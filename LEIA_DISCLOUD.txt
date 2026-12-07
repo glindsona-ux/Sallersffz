@@ -1,0 +1,46 @@
+SALLERS - FFZ  |  PACOTE PARA DISCLOUD  (1 loja por bot)
+
+ANTES DE SUBIR
+1. Abra o config.json e preencha:
+   - "token":   token do seu bot (Developer Portal > Bot > Reset Token)
+   - "owner":   o SEU ID de usuario (quem pode usar o /panel)
+   - "guildId": ID do servidor da loja. Com isso preenchido, o bot sai sozinho de
+                qualquer outro servidor (os dados desta versao sao de UMA loja so).
+2. Developer Portal > Bot: ligue "Server Members Intent" e "Message Content Intent"
+   (o bot tenta ligar sozinho; se nao conseguir, avisa no log).
+3. Compacte a pasta com os arquivos NA RAIZ do zip (o discloud.config precisa ficar na raiz).
+
+SUBIR
+- Envie o zip na Discloud. O discloud.config ja esta pronto (TYPE=bot, MAIN=index.js, RAM=512).
+- Se o log acusar modulo faltando, confira se o package.json foi instalado.
+- Log esperado: "[Startup] Iniciando..." e depois "Bot online!".
+
+CONFIGURAR A LOJA (dentro do Discord)
+- Use /panel. Pagamentos (Mercado Pago, EFI, GoatPay, etc.), produtos, cargos e tickets
+  ficam salvos em DataBaseJson/ (nao precisa de variavel de ambiente para isso).
+
+VARIAVEIS OPCIONAIS (so se a sua hospedagem permitir)
+- DISCORD_TOKEN       alternativa ao "token" do config.json
+- ERROR_WEBHOOK_URL   webhook SEU para receber erros do bot (sem isso, nada e enviado)
+- PORT                porta do servidor web (padrao 8080)
+- DASHBOARD_API_URL / DASHBOARD_API_KEY   so se usar a Dashboard remota
+
+O QUE FOI CORRIGIDO NESTE PACOTE
+- Antes: com o bot em 2+ servidores, ele SAIA DE TODOS a cada boot. Agora so sai de servidores
+  diferentes do "guildId" (e so se estiver preenchido).
+- Antes: erros do bot iam para um webhook fixo no codigo. Agora nada sai sem ERROR_WEBHOOK_URL.
+- DataBaseJson/perms.json estava com um ID pre-autorizado no /panel; foi zerado. Quem entra
+  e o "owner" do config.json (adicionado sozinho no boot).
+- Removidos .shardcloud e squarecloud.config (outras hospedagens).
+
+REVISE ANTES DE ABRIR PARA CLIENTES
+- wallet_key.json: se for usar a Wallet, coloque a apiKey e revise as taxas (padrao do pacote:
+  entrada R$ 0,30 fixo / saida R$ 0,50 fixo).
+- Suporte: preencha "conviteSuporte" no config.json com o SEU convite (https://discord.gg/...).
+  Vazio = sem botao/link de suporte. O botao Dashboard do /restart usa o dominio do link.json.
+- PERFIL_DISCORD.txt e so um texto de divulgacao e ainda traz o link antigo: troque pelo seu.
+- Auth02 (verificacao por OAuth) usa servicos de terceiros em *.camposcloud.app.
+- DADOS: tudo fica em DataBaseJson/. Nao suba o zip por cima de uma loja ja em uso sem
+  antes baixar um backup.
+- Nao ha teste real conectado ao Discord/pagamentos neste pacote: faca uma compra de
+  valor baixo de ponta a ponta antes de divulgar.

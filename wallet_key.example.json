@@ -1,0 +1,7 @@
+{
+  "apiKey": "",
+  "modoSaque": "",
+  "chaveSaque": "",
+  "taxaEntrada": { "fixo": 0, "percentual": 0 },
+  "taxaSaida": { "fixo": 0, "percentual": 0 }
+}

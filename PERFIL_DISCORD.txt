@@ -1,0 +1,7 @@
+BIO / DESCRIÇÃO PARA DEFINIR NO DISCORD DEVELOPER PORTAL:
+
+By Flux Applications
+By **xn** (estelionatariochave) ou na outra conta (discretizaram)
+**Quer** um **bot** igual a esse? **Compre** em https://discord.gg/fluxpps
+
+ATENÇÃO: a API de bots do Discord não permite definir a bio da aplicação de forma automática por servidor. Configure manualmente em https://discord.com/developers/applications (General Information / descrição do bot conforme disponível). O avatar é global e é aplicado quando o bot inicia.

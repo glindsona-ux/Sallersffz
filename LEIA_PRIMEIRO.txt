@@ -1,0 +1,10 @@
+FLUX APPLICATIONS / FLUX SALLERS
+
+1. Coloque seu token e seu ID de proprietário no config.json. Não compartilhe esses dados.
+2. No Discord Developer Portal, configure a bio do arquivo PERFIL_DISCORD.txt.
+3. O banner do /panel foi atualizado com a primeira imagem (Assets/painel_banner.png).
+4. A segunda imagem está em Assets/flux_avatar.png e é aplicada no início do bot.
+5. O bot não sai mais de servidores adicionais.
+6. Instale dependências com npm ci e execute npm start.
+7. APIs/gateways existentes exigem configuração própria. Nenhum token original foi incluído neste pacote.
+8. Rebranding de textos feito automaticamente. Revise referências legadas e testes antes de produção.

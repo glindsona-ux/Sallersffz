@@ -1,0 +1,38 @@
+FLUX APPLICATIONS - ATUALIZACAO DE TICKETS, CHECKOUT E EMOJIS
+
+1. /add_emojis
+   - Comando de administracao (somente pessoas autorizadas pelo bot).
+   - Registra ate 25 emojis por execucao (parametro quantidade: 1 a 100).
+   - Verifica os ja cadastrados, nao apaga emojis existentes.
+   - Para importar o restante, rode o comando de novo depois de concluir.
+   - O Discord limita a quantidade de emojis de aplicacao e pode rate-limitar a API.
+   - Os arquivos de emoji permanecem em FunctionEmojis/larp (452 imagens).
+
+2. TICKETS
+   - Nova abertura: aviso 'Evite menções.', seletor Staff/Membro e botoes
+     Notificar / Assumir Ticket / Deletar e Salvar.
+   - Mini mensagem 'Ola ... Em que podemos ajudar?' apos a abertura.
+   - Painel Staff: adicionar membro, criar call, pedir ajuda, renomear,
+     definir prioridade e assunto.
+   - Painel Membro: adicionar participante e chamar atendente.
+   - Quando o ticket e assumido, o bot atualiza o painel e desativa
+     o botao Assumir Ticket; envia aviso no ticket e DM ao cliente.
+   - Notificar envia DM com status, ultima atualizacao, link para o ticket.
+   - Botao Deletar e Salvar reaproveita fechamento com transcript existente.
+   - Respeita permissao de staff, dono e cooldown de notificacoes.
+
+3. CHECKOUT
+   - Botao Ir para o Pagamento em destaque, com o emoji de confirmacao
+     do proprio bot sempre que cadastrado.
+   - Texto de conferência de valores no resumo do pedido.
+   - Ações de quantidade, cupom e cancelamento preservadas.
+
+4. PERFIL
+   - Mantidos banner Flux, logo FS e orientacoes do PERFIL_DISCORD.txt.
+   - A bio da aplicacao precisa ser configurada no Developer Portal.
+
+5. LIMITACOES
+   - Checagem de sintaxe JS aprovada; nao houve teste real conectado ao Discord.
+   - As mensagens com emojis personalizados dependem de registro no aplicativo.
+   - Verifique cargos administrativos e configuracoes de ticket no /panel.
+   - O comando /add_emojis pode encontrar o limite de emojis do aplicativo.

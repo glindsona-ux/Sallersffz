@@ -1,0 +1,24 @@
+FLUX APPLICATIONS — PACK LARP
+
+Foram adicionados 452 emojis (448 PNG e 4 GIF) na pasta FunctionEmojis/larp/.
+Nomes recebem o prefixo larp_ para não sobrescrever os emojis que já existem.
+Exemplos: larp_checkbranco, larp_carrinhobranco, larp_gift.
+
+IMPORTANTE: ter arquivos PNG/GIF no bot não significa que os emojis já estejam cadastrados
+no Discord. Cada emoji personalizado precisa de um ID pertencente à aplicação.
+O bot agora reconhece os nomes do novo pacote e pode registrá-los aos poucos durante
+a inicialização (15 por início, definido pela variável opcional FLUX_EMOJI_BATCH).
+O Discord pode impor limites de quantidade e taxa de envio; erros são registrados no console.
+
+Para enviar manualmente até 40 por execução, sem apagar os existentes:
+  1. Configure DISCORD_TOKEN e DISCORD_CLIENT_ID como variáveis de ambiente na sua hospedagem.
+  2. Execute: node Scripts/registrar_larp_flux.js
+  3. Repita quando necessário, até completar o que sua aplicação comportar.
+
+Opcional: FLUX_EMOJI_LIMIT=100 modifica a quantidade por execução (máx. 452).
+O script gera/atualiza os IDs em DataBaseJson/emojis.json.
+
+Os emojis novos ficam disponíveis no helper via seus nomes (Ex.: EmojisHelper.get('larp_checkbranco')).
+Os emojis antigos e a marca Flux foram preservados. Nenhum token foi incluído.
+O ZIP passou na validação de integridade e os JavaScripts alterados passaram na checagem de sintaxe;
+a conexão com a API Discord não foi testada aqui.

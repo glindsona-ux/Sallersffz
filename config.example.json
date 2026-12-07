@@ -1,0 +1,28 @@
+{
+  "token": "COLOQUE_O_TOKEN_DO_BOT_AQUI",
+  "owner": "COLOQUE_SEU_ID_AQUI",
+  "guildId": "",
+  "multiServidor": true,
+  "licencaObrigatoria": true,
+  "diasTesteGratis": 3,
+  "guildsLivres": [],
+  "licencaPagamento": {
+    "mpAccessToken": "",
+    "precos": {
+      "SEMANAL": 9.9,
+      "MENSAL": 29.9,
+      "TRIMESTRAL": 79.9,
+      "ANUAL": 249.9
+    },
+    "validadeMin": 30
+  },
+  "planos": {
+    "TESTE": 3,
+    "SEMANAL": 7,
+    "MENSAL": 30,
+    "TRIMESTRAL": 90,
+    "SEMESTRAL": 180,
+    "ANUAL": 365
+  },
+  "conviteSuporte": ""
+}

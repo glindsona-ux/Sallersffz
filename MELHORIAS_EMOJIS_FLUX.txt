@@ -1,0 +1,15 @@
+FLUX APPLICATIONS — MELHORIAS DE EMOJIS
+
+1. Carrinho: botão Ir para o Pagamento passou a usar o emoji _confirm_emoji (check) do pacote, com fallback ✅.
+2. EmojiRegras: identificação de pagamento, gift cards, custos, IA e 2FA aprimorada.
+3. EmojiAuto: adiciona emoji por rótulo e identificador aos botões e opções de menus que ainda não tinham ícone quando renderizados por builders Discord.js.
+4. res.js: aplica a mesma regra aos componentes V2 enviados como objetos simples.
+5. Botão Voltar ao painel recebeu o emoji de voltar.
+
+OBSERVAÇÕES:
+- Ícones já atribuídos não foram substituídos (exceto pagamento).
+- Os emojis personalizados precisam pertencer à aplicação Discord e estar disponíveis; a presença no JSON não garante acesso.
+- A regra automática cobre a maioria dos componentes montados via builders e res.js, mas telas que enviam objetos brutos sem passar por esses caminhos podem continuar sem ícone.
+- Não foi realizado teste online. Nenhum comando foi removido nesta versão: a base é exatamente o ZIP enviado com as melhorias de emoji.
+
+SEGURANÇA: token do config.json foi substituído por COLOQUE_SEU_TOKEN_AQUI; recoloque-o de modo privado na hospedagem.
